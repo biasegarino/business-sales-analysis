@@ -1,0 +1,7 @@
+pandas
+matplotlib
+jupyter
+ipykernel
+sqlalchemy
+psycopg2-binary
+python-dotenv
